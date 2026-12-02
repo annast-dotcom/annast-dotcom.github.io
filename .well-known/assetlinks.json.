@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.personal.cards.colortest",
+      "sha256_cert_fingerprints": [
+        "D8:0E:40:78:5E:DE:AE:CA:61:0E:78:92:0C:E7:99:E9:77:1F:C4:52:78:52:6F:A2:71:BB:9E:B4:8A:32:D3:DF"
+      ]
+    }
+  }
+]
